@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VIP SHOP — تصميم مواقع إلكترونية احترافية</title>
+<meta name="description" content="VIP SHOP ينشئ موقعك الإلكتروني الاحترافي: متجر إلكتروني، مطعم، معرض أعمال، عقارات والمزيد. اجذب المزيد من العملاء بموقع يبعث على الثقة.">
+<style>
+/* =========================================================
+   ⚙️  الإعداد — عدّل هذا السطر فقط في الأسفل (JavaScript)
+   ضع رقم واتساب الخاص بك (صيغة دولية، بدون + وبدون مسافات)
+   مثال الجزائر : 213xxxxxxxxxx
+   ========================================================= */
+:root{
+  --gold:#e0b64e;
+  --gold-2:#f7d67a;
+  --gold-deep:#c99a2e;
+  --bg:#0b0b0f;
+  --bg-2:#131320;
+  --card:#181826;
+  --text:#f4f4f7;
+  --muted:#a9a9bd;
+  --line:rgba(255,255,255,.08);
+  --radius:18px;
+  --shadow:0 20px 60px rgba(0,0,0,.45);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  font-family:'Segoe UI','Tahoma','Cairo',system-ui,-apple-system,Arial,sans-serif;
+  background:var(--bg);
+  color:var(--text);
+  line-height:1.7;
+  overflow-x:hidden;
+}
+a{text-decoration:none;color:inherit}
+img{max-width:100%;display:block}
+.container{width:100%;max-width:1180px;margin:0 auto;padding:0 22px}
+
+/* ---------- أزرار جذّابة ---------- */
+.btn{
+  display:inline-flex;align-items:center;gap:10px;
+  font-weight:800;font-size:1.05rem;
+  padding:16px 34px;border:none;border-radius:60px;cursor:pointer;
+  background:linear-gradient(135deg,var(--gold-2),var(--gold-deep));
+  color:#1a1204;
+  box-shadow:0 12px 30px rgba(224,182,78,.35);
+  transition:transform .25s ease, box-shadow .25s ease, filter .25s ease;
+  position:relative;overflow:hidden;
+  animation:pulse 2.6s infinite;
+  font-family:inherit;
+}
+.btn:hover{transform:translateY(-4px) scale(1.03);box-shadow:0 18px 45px rgba(224,182,78,.55);filter:brightness(1.08)}
+.btn:active{transform:translateY(-1px)}
+.btn.big{font-size:1.2rem;padding:20px 46px}
+.btn-ghost{
+  background:transparent;color:var(--gold);
+  border:2px solid var(--gold);box-shadow:none;animation:none;
+}
+.btn-ghost:hover{background:var(--gold);color:#1a1204}
+.btn-wa{
+  background:linear-gradient(135deg,#25D366,#128C7E);
+  color:#fff;
+  box-shadow:0 12px 30px rgba(37,211,102,.4);
+  animation:pulse-wa-btn 2.6s infinite;
+}
+.btn-wa:hover{box-shadow:0 18px 45px rgba(37,211,102,.6)}
+@keyframes pulse-wa-btn{
+  0%{box-shadow:0 12px 30px rgba(37,211,102,.4),0 0 0 0 rgba(37,211,102,.45)}
+  70%{box-shadow:0 12px 30px rgba(37,211,102,.4),0 0 0 18px rgba(37,211,102,0)}
+  100%{box-shadow:0 12px 30px rgba(37,211,102,.4),0 0 0 0 rgba(37,211,102,0)}
+}
+.wa-ico{width:24px;height:24px;flex:none}
+@keyframes pulse{
+  0%{box-shadow:0 12px 30px rgba(224,182,78,.35),0 0 0 0 rgba(224,182,78,.45)}
+  70%{box-shadow:0 12px 30px rgba(224,182,78,.35),0 0 0 18px rgba(224,182,78,0)}
+  100%{box-shadow:0 12px 30px rgba(224,182,78,.35),0 0 0 0 rgba(224,182,78,0)}
+}
+
+/* ---------- الهيدر ---------- */
+header{
+  position:sticky;top:0;z-index:50;
+  backdrop-filter:blur(12px);
+  background:rgba(11,11,15,.72);
+  border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;justify-content:space-between;height:74px}
+.logo{display:flex;align-items:center;gap:12px;font-weight:900;font-size:1.4rem;letter-spacing:1px}
+.logo .badge{
+  width:44px;height:44px;border-radius:12px;
+  background:linear-gradient(135deg,var(--gold-2),var(--gold-deep));
+  display:grid;place-items:center;color:#1a1204;font-weight:900;font-size:1.1rem;
+  box-shadow:0 8px 20px rgba(224,182,78,.4);
+}
+.logo span.g{color:var(--gold)}
+.nav-links{display:flex;gap:28px;align-items:center}
+.nav-links a{color:var(--muted);font-weight:600;transition:color .2s}
+.nav-links a:hover{color:var(--gold)}
+.nav .btn{padding:11px 24px;font-size:.95rem;animation:none}
+@media(max-width:860px){.nav-links{display:none}}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;
+  padding:90px 0 70px;
+  background:
+    radial-gradient(900px 500px at 20% -10%, rgba(224,182,78,.18), transparent 60%),
+    radial-gradient(700px 500px at 100% 20%, rgba(120,80,255,.10), transparent 60%),
+    var(--bg);
+  overflow:hidden;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:50px;align-items:center}
+.tagline{
+  display:inline-flex;align-items:center;gap:8px;
+  background:rgba(224,182,78,.12);border:1px solid rgba(224,182,78,.35);
+  color:var(--gold);font-weight:700;font-size:.9rem;
+  padding:8px 16px;border-radius:40px;margin-bottom:22px;
+}
+.hero h1{
+  font-size:3.1rem;line-height:1.25;font-weight:900;margin-bottom:20px;
+}
+.hero h1 .hl{
+  background:linear-gradient(135deg,var(--gold-2),var(--gold-deep));
+  -webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;
+}
+.hero p.lead{font-size:1.22rem;color:var(--muted);max-width:560px;margin-bottom:32px}
+.hero-cta{display:flex;gap:16px;flex-wrap:wrap;align-items:center}
+.hero-stats{display:flex;gap:34px;margin-top:40px;flex-wrap:wrap}
+.stat b{font-size:2rem;color:var(--gold);display:block;line-height:1}
+.stat small{color:var(--muted);font-size:.9rem}
+
+/* واجهة المتصفح */
+.browser{
+  background:var(--card);border:1px solid var(--line);border-radius:16px;
+  box-shadow:var(--shadow);overflow:hidden;transform:perspective(1400px) rotateY(9deg) rotateX(3deg);
+  transition:transform .5s ease;
+}
+.browser:hover{transform:perspective(1400px) rotateY(0) rotateX(0)}
+.browser .bar{display:flex;align-items:center;gap:7px;padding:12px 14px;background:#0f0f18;border-bottom:1px solid var(--line)}
+.dot{width:11px;height:11px;border-radius:50%}
+.dot.r{background:#ff5f57}.dot.y{background:#febc2e}.dot.g{background:#28c840}
+.browser .url{margin-right:12px;flex:1;background:#1c1c2b;border-radius:8px;padding:6px 12px;color:var(--muted);font-size:.75rem;direction:ltr;text-align:left}
+.browser .screen{height:330px;background:linear-gradient(160deg,#1b1b2e,#0f0f18);position:relative;overflow:hidden}
+.float-card{
+  position:absolute;background:rgba(24,24,38,.92);border:1px solid var(--line);
+  border-radius:12px;padding:12px 16px;font-size:.85rem;box-shadow:var(--shadow);
+  animation:floaty 4s ease-in-out infinite;
+}
+@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
+
+@media(max-width:860px){
+  .hero-grid{grid-template-columns:1fr;gap:36px}
+  .hero h1{font-size:2.2rem}
+  .browser{transform:none}
+}
+
+/* ---------- الأقسام ---------- */
+section{padding:80px 0}
+.section-head{text-align:center;max-width:700px;margin:0 auto 54px}
+.section-head .kicker{color:var(--gold);font-weight:800;letter-spacing:2px;font-size:.85rem}
+.section-head h2{font-size:2.3rem;font-weight:900;margin:12px 0 14px}
+.section-head p{color:var(--muted);font-size:1.1rem}
+
+/* الثقة */
+.trust{background:var(--bg-2)}
+.trust-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.trust-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:32px 28px;transition:transform .3s, border-color .3s;
+}
+.trust-card:hover{transform:translateY(-6px);border-color:rgba(224,182,78,.4)}
+.trust-card .ic{font-size:2.2rem;margin-bottom:14px}
+.trust-card h3{font-size:1.25rem;margin-bottom:8px}
+.trust-card p{color:var(--muted)}
+@media(max-width:860px){.trust-grid{grid-template-columns:1fr}}
+
+/* الخطوات */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;counter-reset:step}
+.step{position:relative;padding:28px 22px;background:var(--card);border:1px solid var(--line);border-radius:var(--radius)}
+.step::before{
+  counter-increment:step;content:"0" counter(step);
+  font-size:2.4rem;font-weight:900;color:rgba(224,182,78,.28);display:block;margin-bottom:8px;
+}
+.step h4{margin-bottom:6px;font-size:1.1rem}
+.step p{color:var(--muted);font-size:.95rem}
+@media(max-width:860px){.steps{grid-template-columns:1fr}}
+
+/* الآراء */
+.testi-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.testi{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:28px}
+.testi .stars{color:var(--gold);margin-bottom:12px;letter-spacing:2px}
+.testi p{color:#e8e8f0;margin-bottom:18px}
+.testi .who{display:flex;align-items:center;gap:12px}
+.testi .av{width:44px;height:44px;border-radius:50%;background:linear-gradient(135deg,var(--gold-2),var(--gold-deep));display:grid;place-items:center;color:#1a1204;font-weight:900}
+.testi .who b{display:block}
+.testi .who small{color:var(--muted)}
+@media(max-width:860px){.testi-grid{grid-template-columns:1fr}}
+
+/* ---------- النموذج ---------- */
+.form-section{
+  background:
+    radial-gradient(700px 400px at 0% 0%, rgba(224,182,78,.15), transparent 60%),
+    var(--bg-2);
+}
+.form-wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:46px;align-items:center}
+.form-left h2{font-size:2.3rem;font-weight:900;margin-bottom:16px}
+.form-left p{color:var(--muted);font-size:1.1rem;margin-bottom:26px}
+.form-left .check{display:flex;align-items:center;gap:12px;margin-bottom:14px;font-weight:600}
+.form-left .check .ic{color:var(--gold);font-size:1.2rem}
+.form-card{
+  background:var(--card);border:1px solid var(--line);border-radius:22px;
+  padding:36px;box-shadow:var(--shadow);
+}
+.form-card h3{font-size:1.5rem;margin-bottom:6px}
+.form-card .sub{color:var(--muted);margin-bottom:22px;font-size:.95rem}
+.field{margin-bottom:18px}
+.field label{display:block;font-weight:700;margin-bottom:8px;font-size:.95rem}
+.field input,.field select,.field textarea{
+  width:100%;padding:14px 16px;border-radius:12px;border:1px solid var(--line);
+  background:#12121d;color:var(--text);font-size:1rem;font-family:inherit;transition:border-color .2s,box-shadow .2s;
+}
+.field input:focus,.field select:focus,.field textarea:focus{
+  outline:none;border-color:var(--gold);box-shadow:0 0 0 4px rgba(224,182,78,.15);
+}
+.field .row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.form-card .btn{width:100%;justify-content:center;margin-top:8px}
+.form-note{text-align:center;color:var(--muted);font-size:.85rem;margin-top:14px}
+@media(max-width:860px){.form-wrap{grid-template-columns:1fr;gap:32px}.field .row{grid-template-columns:1fr}}
+
+/* الشريط النهائي */
+.cta-band{text-align:center;background:linear-gradient(135deg,rgba(224,182,78,.14),rgba(224,182,78,.04))}
+.cta-band h2{font-size:2.4rem;font-weight:900;margin-bottom:16px}
+.cta-band p{color:var(--muted);font-size:1.15rem;margin-bottom:28px}
+
+/* الفوتر */
+footer{background:#08080c;border-top:1px solid var(--line);padding:44px 0 30px}
+.foot{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+.foot .muted{color:var(--muted);font-size:.9rem}
+.foot .socials{display:flex;gap:14px}
+.foot .socials a{width:40px;height:40px;border-radius:10px;background:var(--card);display:grid;place-items:center;transition:.25s}
+.foot .socials a:hover{background:var(--gold);color:#1a1204}
+
+/* زر واتساب العائم */
+.wa-float{
+  position:fixed;left:22px;bottom:22px;z-index:80;
+  width:62px;height:62px;border-radius:50%;
+  background:#25D366;display:grid;place-items:center;color:#fff;font-size:1.9rem;
+  box-shadow:0 10px 30px rgba(37,211,102,.5);animation:pulse-wa 2.2s infinite;
+}
+@keyframes pulse-wa{0%{box-shadow:0 10px 30px rgba(37,211,102,.5),0 0 0 0 rgba(37,211,102,.5)}70%{box-shadow:0 10px 30px rgba(37,211,102,.5),0 0 0 16px rgba(37,211,102,0)}100%{box-shadow:0 10px 30px rgba(37,211,102,.5),0 0 0 0 rgba(37,211,102,0)}}
+
+/* ظهور عند التمرير */
+.reveal{opacity:0;transform:translateY(30px);transition:opacity .7s ease,transform .7s ease}
+.reveal.on{opacity:1;transform:none}
+</style>
+</head>
+<body>
+
+<!-- ================= الهيدر ================= -->
+<header>
+  <div class="container nav">
+    <div class="logo"><div class="badge">V</div><div>VIP <span class="g">SHOP</span></div></div>
+    <nav class="nav-links">
+      <a href="#formulaire" class="btn">اطلب عرض سعر</a>
+    </nav>
+  </div>
+</header>
+
+<!-- ================= النموذج (في الأعلى) ================= -->
+<section id="formulaire" class="form-section">
+  <div class="container form-wrap">
+    <div class="form-left reveal">
+      <h2>مستعدّ لإطلاق موقعك؟ 🚀</h2>
+      <p>املأ هذا النموذج وسيتواصل معك فريقنا بسرعة مع <b>عرض سعر مجاني</b> وبدون أي التزام.</p>
+      <div class="check"><span class="ic">✔</span> ردّ خلال أقل من 24 ساعة</div>
+      <div class="check"><span class="ic">✔</span> عرض سعر مجاني 100%</div>
+      <div class="check"><span class="ic">✔</span> بدون أي التزام</div>
+      <div class="check"><span class="ic">✔</span> نصائح مخصّصة مجانية</div>
+    </div>
+
+    <div class="form-card reveal">
+      <h3>اطلب عرض سعرك المجاني</h3>
+      <p class="sub">املأ معلوماتك، ونحن نتكفّل بالباقي.</p>
+      <form id="leadForm">
+        <div class="field">
+          <div class="row">
+            <div>
+              <label for="nom">اللقب *</label>
+              <input type="text" id="nom" name="nom" placeholder="لقبك" required>
+            </div>
+            <div>
+              <label for="prenom">الاسم *</label>
+              <input type="text" id="prenom" name="prenom" placeholder="اسمك" required>
+            </div>
+          </div>
+        </div>
+        <div class="field">
+          <label for="tel">رقم الهاتف *</label>
+          <input type="tel" id="tel" name="tel" placeholder="مثال : 0555 12 34 56" required>
+        </div>
+        <div class="field">
+          <label for="type">ما نوع الموقع الذي تريده؟ *</label>
+          <select id="type" name="type" required>
+            <option value="" disabled selected>-- اختر نوع موقعك --</option>
+            <option>متجر إلكتروني (E-commerce)</option>
+            <option>مطعم / مأكولات سريعة</option>
+            <option>موقع تعريفي لشركة</option>
+            <option>معرض أعمال شخصي / مستقل</option>
+            <option>وكالة عقارية</option>
+            <option>عيادة / مكتب طبّي</option>
+            <option>تكوين / مدرسة</option>
+            <option>أعراس / مناسبات</option>
+            <option>أخرى (أوضّح عبر الهاتف)</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="message">رسالة (اختياري)</label>
+          <textarea id="message" name="message" rows="3" placeholder="صِف مشروعك في بضع كلمات..."></textarea>
+        </div>
+        <button type="submit" class="btn btn-wa big">
+          <svg class="wa-ico" viewBox="0 0 32 32" fill="currentColor" xmlns="http://www.w3.org/2000/svg"><path d="M16 3C9.4 3 4 8.4 4 15c0 2.1.6 4.2 1.6 6L4 29l8.2-1.6c1.7.9 3.7 1.4 5.8 1.4 6.6 0 12-5.4 12-12S22.6 3 16 3zm0 21.8c-1.8 0-3.6-.5-5.1-1.4l-.4-.2-4.9 1 1-4.7-.2-.4c-1-1.6-1.5-3.4-1.5-5.3C4.4 9.6 9.6 4.4 16 4.4S27.6 9.6 27.6 16 22.4 24.8 16 24.8zm6.6-8.1c-.4-.2-2.1-1-2.4-1.1-.3-.1-.6-.2-.8.2-.2.4-.9 1.1-1.1 1.3-.2.2-.4.2-.8.1-.4-.2-1.5-.6-2.9-1.8-1.1-.9-1.8-2.1-2-2.5-.2-.4 0-.6.2-.8.2-.2.4-.4.5-.7.2-.2.2-.4.4-.6.1-.3 0-.5 0-.7-.1-.2-.8-2-1.1-2.7-.3-.7-.6-.6-.8-.6h-.7c-.2 0-.6.1-.9.4-.3.4-1.2 1.2-1.2 2.9s1.2 3.4 1.4 3.6c.2.2 2.5 3.8 6 5.3.8.4 1.5.6 2 .8.8.3 1.6.2 2.2.1.7-.1 2.1-.9 2.4-1.7.3-.8.3-1.6.2-1.7-.1-.2-.3-.3-.7-.5z"/></svg>
+          أرسل عبر واتساب
+        </button>
+        <p class="form-note">🔒 معلوماتك تبقى سرية. لن نشاركها أبدًا.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ================= Hero ================= -->
+<section class="hero">
+  <div class="container hero-grid">
+    <div>
+      <span class="tagline">⭐ الوكالة رقم 1 في تصميم المواقع</span>
+      <h1>موقعك الإلكتروني <span class="hl">الاحترافي</span> يجلب لك الزبائن على مدار الساعة</h1>
+      <p class="lead">في <b>VIP SHOP</b> نصمّم مواقع عصرية وسريعة ومربحة. موقع تعريفي، متجر إلكتروني، مطعم، عقارات… نحوّل فكرتك إلى موقع يبعث على الثقة ويزيد مبيعاتك.</p>
+      <div class="hero-cta">
+        <a href="#formulaire" class="btn big">🚀 أريد موقعي الآن</a>
+        <a href="#formulaire" class="btn btn-ghost">اطلب عرض سعر مجاني</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><b>+14</b><small>موقع تم إنجازه</small></div>
+        <div class="stat"><b>98%</b><small>عملاء راضون</small></div>
+        <div class="stat"><b>7 أيام</b><small>متوسط مدة التسليم</small></div>
+      </div>
+    </div>
+    <div>
+      <div class="browser">
+        <div class="bar">
+          <span class="dot r"></span><span class="dot y"></span><span class="dot g"></span>
+          <div class="url">🔒 your-business.com</div>
+        </div>
+        <div class="screen">
+          <div class="float-card" style="top:26px;right:22px">💰 <b>+230%</b> مبيعات</div>
+          <div class="float-card" style="bottom:30px;left:22px;animation-delay:1.2s">📱 متوافق 100% مع الهاتف</div>
+          <div class="float-card" style="top:130px;left:40px;animation-delay:.6s">⚡ موقع فائق السرعة</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= الفوتر ================= -->
+<footer>
+  <div class="container foot">
+    <div class="logo"><div class="badge">V</div><div>VIP <span class="g">SHOP</span></div></div>
+    <div class="muted">© 2026 VIP SHOP — تصميم مواقع إلكترونية احترافية. جميع الحقوق محفوظة.</div>
+    <div class="socials">
+      <a href="#" title="Facebook">📘</a>
+      <a href="#" title="Instagram">📸</a>
+      <a href="#" title="WhatsApp">💬</a>
+    </div>
+  </div>
+</footer>
+
+<!-- زر واتساب العائم -->
+<a class="wa-float" id="waFloat" href="#formulaire" title="تواصل معنا عبر واتساب">💬</a>
+
+<script>
+/* ==========================================================
+   ⚙️  ضع رقم واتساب الخاص بك هنا (بدون + وبدون مسافات)
+   مثال الجزائر : 213770123456
+   ========================================================== */
+const WHATSAPP_NUMBER = "213792779320";
+
+/* رابط زر واتساب العائم */
+document.getElementById('waFloat').href =
+  "https://wa.me/" + WHATSAPP_NUMBER + "?text=" +
+  encodeURIComponent("مرحبًا VIP SHOP، أرغب في معلومات حول تصميم موقعي الإلكتروني.");
+
+/* إرسال النموذج -> واتساب (بدون خادم) */
+document.getElementById('leadForm').addEventListener('submit', function(e){
+  e.preventDefault();
+  const nom     = document.getElementById('nom').value.trim();
+  const prenom  = document.getElementById('prenom').value.trim();
+  const tel     = document.getElementById('tel').value.trim();
+  const type    = document.getElementById('type').value;
+  const message = document.getElementById('message').value.trim();
+
+  const texte =
+    "🌟 طلب جديد — VIP SHOP 🌟%0A%0A" +
+    "👤 اللقب : " + nom + "%0A" +
+    "👤 الاسم : " + prenom + "%0A" +
+    "📞 الهاتف : " + tel + "%0A" +
+    "🖥️ نوع الموقع : " + type + "%0A" +
+    (message ? ("📝 الرسالة : " + message + "%0A") : "");
+
+  window.open("https://wa.me/" + WHATSAPP_NUMBER + "?text=" + texte, "_blank");
+});
+
+/* ظهور العناصر عند التمرير */
+const io = new IntersectionObserver(function(entries){
+  entries.forEach(function(en){ if(en.isIntersecting){ en.target.classList.add('on'); io.unobserve(en.target); } });
+},{threshold:.12});
+document.querySelectorAll('.reveal').forEach(function(el){ io.observe(el); });
+</script>
+
+</body>
+</html>

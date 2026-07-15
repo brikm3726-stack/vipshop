@@ -1,0 +1,54 @@
+========================================
+   VIP SHOP — SITE WEB (à utiliser)
+========================================
+
+CONTENU DU DOSSIER
+------------------
+- index.html      → Le site en FRANÇAIS
+- index-ar.html   → Le site en ARABE (العربية)
+
+
+ÉTAPE 1 : METTRE TON NUMÉRO WHATSAPP  (TRÈS IMPORTANT)
+------------------------------------------------------
+Le formulaire envoie les demandes des clients directement
+sur ton WhatsApp. Tu dois mettre ton numéro dans les DEUX fichiers.
+
+1. Ouvre index.html (clic droit > Ouvrir avec > Bloc-notes)
+2. Cherche cette ligne, tout en bas :
+
+       const WHATSAPP_NUMBER = "213000000000";
+
+3. Remplace 213000000000 par ton numéro.
+   Format : indicatif pays + numéro, SANS + ni espaces.
+   Exemple Algérie : 213770123456
+   (le premier 0 du numéro devient 213)
+
+4. Enregistre le fichier.
+5. Fais la même chose dans index-ar.html.
+
+
+ÉTAPE 2 : TESTER LE SITE
+------------------------
+Double-clique sur index.html (ou index-ar.html)
+Il s'ouvre dans ton navigateur.
+Remplis le formulaire et clique "Envoyer" pour tester WhatsApp.
+
+
+ÉTAPE 3 : METTRE EN LIGNE (pour la pub Facebook)
+------------------------------------------------
+Pour avoir un lien internet à mettre dans ta pub Facebook :
+- Option gratuite facile : https://app.netlify.com/drop
+  (glisse-dépose le fichier index.html, tu obtiens un lien)
+- Ou GitHub Pages.
+Demande à Claude de t'aider étape par étape.
+
+
+NOTES
+-----
+- Le site marche parfaitement sur téléphone (important pour Facebook).
+- Le formulaire demande : Nom, Prénom, Téléphone, Type de site.
+- Aucune installation nécessaire, tout est dans le fichier HTML.
+
+========================================
+   VIP SHOP © 2026
+========================================
