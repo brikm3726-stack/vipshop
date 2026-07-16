@@ -1,5 +1,5 @@
 ========================================
-   WEBFLEX — SITE WEB (à utiliser)
+   SHOPFLEX — SITE WEB (à utiliser)
 ========================================
 
 CONTENU DU DOSSIER
@@ -50,5 +50,5 @@ NOTES
 - Aucune installation nécessaire, tout est dans le fichier HTML.
 
 ========================================
-   WEBFLEX © 2026
+   SHOPFLEX © 2026
 ========================================
