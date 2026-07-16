@@ -1,5 +1,5 @@
 ========================================
-   WEBFLOW — SITE WEB (à utiliser)
+   WEBFLEX — SITE WEB (à utiliser)
 ========================================
 
 CONTENU DU DOSSIER
@@ -50,5 +50,5 @@ NOTES
 - Aucune installation nécessaire, tout est dans le fichier HTML.
 
 ========================================
-   WEBFLOW © 2026
+   WEBFLEX © 2026
 ========================================
