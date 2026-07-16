@@ -1,5 +1,5 @@
 ========================================
-   WEB SITE — SITE WEB (à utiliser)
+   WEBFLOW — SITE WEB (à utiliser)
 ========================================
 
 CONTENU DU DOSSIER
@@ -50,5 +50,5 @@ NOTES
 - Aucune installation nécessaire, tout est dans le fichier HTML.
 
 ========================================
-   WEB SITE © 2026
+   WEBFLOW © 2026
 ========================================
