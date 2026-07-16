@@ -232,23 +232,24 @@ section{padding:80px 0}
 .sales-chart .arrow{opacity:0;animation:popArrow .4s ease forwards 2s}
 @keyframes popArrow{to{opacity:1}}
 .form-card{
-  background:var(--card);border:1px solid var(--line);border-radius:22px;
-  padding:36px;box-shadow:var(--shadow);
+  background:#fff;border:1px solid rgba(0,0,0,.08);border-radius:22px;
+  padding:36px;box-shadow:var(--shadow);color:#14141c;
 }
-.form-card h3{font-size:1.5rem;margin-bottom:6px}
-.form-card .sub{color:var(--muted);margin-bottom:22px;font-size:.95rem}
+.form-card h3{font-size:1.5rem;margin-bottom:6px;color:#14141c}
+.form-card .sub{color:#5c5c72;margin-bottom:22px;font-size:.95rem}
 .field{margin-bottom:18px}
-.field label{display:block;font-weight:700;margin-bottom:8px;font-size:.95rem}
+.field label{display:block;font-weight:700;margin-bottom:8px;font-size:.95rem;color:#14141c}
 .field input,.field select,.field textarea{
-  width:100%;padding:14px 16px;border-radius:12px;border:1px solid var(--line);
-  background:#12121d;color:var(--text);font-size:1rem;font-family:inherit;transition:border-color .2s,box-shadow .2s;
+  width:100%;padding:14px 16px;border-radius:12px;border:1px solid rgba(0,0,0,.14);
+  background:#f7f7fa;color:#14141c;font-size:1rem;font-family:inherit;transition:border-color .2s,box-shadow .2s;
 }
+.field input::placeholder,.field textarea::placeholder{color:#9a9aad}
 .field input:focus,.field select:focus,.field textarea:focus{
   outline:none;border-color:var(--gold);box-shadow:0 0 0 4px rgba(224,182,78,.15);
 }
 .field .row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
 .form-card .btn{width:100%;justify-content:center;margin-top:8px}
-.form-note{text-align:center;color:var(--muted);font-size:.85rem;margin-top:14px}
+.form-note{text-align:center;color:#5c5c72;font-size:.85rem;margin-top:14px}
 @media(max-width:860px){.form-wrap{grid-template-columns:1fr;gap:32px}.field .row{grid-template-columns:1fr}}
 
 /* الشريط النهائي */
