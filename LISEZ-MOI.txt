@@ -1,5 +1,5 @@
 ========================================
-   VIP SHOP — SITE WEB (à utiliser)
+   WEB SITE — SITE WEB (à utiliser)
 ========================================
 
 CONTENU DU DOSSIER
@@ -50,5 +50,5 @@ NOTES
 - Aucune installation nécessaire, tout est dans le fichier HTML.
 
 ========================================
-   VIP SHOP © 2026
+   WEB SITE © 2026
 ========================================
